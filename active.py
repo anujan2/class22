@@ -1,0 +1,11 @@
+mydict={'name':'jack','age':26}
+print(mydict['name'])
+mydict['gender']="male"
+print(mydict)
+print("length=",len(mydict))
+mydict['gender']="male"
+print(mydict)
+mydict["age"]=12
+print(mydict)
+mydict.pop("name")
+print(mydict)
